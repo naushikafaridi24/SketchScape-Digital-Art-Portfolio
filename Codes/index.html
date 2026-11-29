@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SketchScape | Where Art Finds Its Audience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">SketchScape</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#artists">Artists</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-tagline">A space for creativity and expression</p>
+
+            <h1>Where Art Finds Its Audience</h1>
+
+            <p>
+                Discover emerging artists, explore original creations
+                and celebrate the stories behind every stroke.
+            </p>
+
+            <a href="#gallery" class="hero-button">Explore Art</a>
+        </div>
+    </section>
+
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <h2>Explore Art</h2>
+
+        <p class="section-description">
+            Explore a collection of creative expressions,
+            artistic styles and imaginative worlds.
+        </p>
+
+        <div class="gallery-controls">
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-category="portrait">
+                    Portraits
+                </button>
+
+                <button class="filter-btn" data-category="architecture">
+                    Architecture
+                </button>
+
+                <button class="filter-btn" data-category="anime">
+                    Anime & Characters
+                </button>
+            </div>
+
+            <select id="artist-filter">
+                <option value="all">All Artists</option>
+                <option value="quashib-faridi">Quashib Faridi</option>
+                <option value="rishika">Rishika Rai</option>
+                <option value="shreya">Shreya Aggarwal</option>
+                <option value="siddhant">Siddhant Bhatt</option>
+                <option value="sonakshi">Sonakshi Kaushik</option>
+            </select>
+        </div>
+
+
+        <!-- ARTWORK GRID -->
+        <div class="gallery-grid">
+
+
+            <!-- QUASHIB ARTWORKS -->
+
+            <div class="art-card"
+                 data-category="portrait"
+                 data-artist="quashib-faridi">
+
+                <img src="images/eye.png" alt="Eye sketch">
+
+                <div class="art-info">
+                    <h3>Eye Study</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="architecture"
+                 data-artist="quashib-faridi">
+
+                <img src="images/frame.png" alt="Architectural artwork">
+
+                <div class="art-info">
+                    <h3>Architectural Study</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/ironman.png" alt="Iron Man artwork">
+
+                <div class="art-info">
+                    <h3>Iron Man</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/aot.png" alt="Anime inspired artwork">
+
+                <div class="art-info">
+                    <h3>Anime Inspiration</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/anime.png" alt="Anime character drawing">
+
+                <div class="art-info">
+                    <h3>Anime Sketch</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="portrait"
+                 data-artist="quashib-faridi">
+
+                <img src="images/purpleArt.png" alt="Purple themed artwork">
+
+                <div class="art-info">
+                    <h3>Colour Study</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="portrait"
+                 data-artist="quashib-faridi">
+
+                <img src="images/joker.png" alt="Joker artwork">
+
+                <div class="art-info">
+                    <h3>The Joker</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/wonderwoman.png" alt="Wonder Woman artwork">
+
+                <div class="art-info">
+                    <h3>Wonder Woman</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/batman.png" alt="Batman artwork">
+
+                <div class="art-info">
+                    <h3>Batman</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/groot.png" alt="Groot artwork">
+
+                <div class="art-info">
+                    <h3>Groot</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/blackpanther.png" alt="Black Panther artwork">
+
+                <div class="art-info">
+                    <h3>Black Panther</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+            <div class="art-card"
+                 data-category="anime"
+                 data-artist="quashib-faridi">
+
+                <img src="images/loki.png" alt="Loki artwork">
+
+                <div class="art-info">
+                    <h3>Loki</h3>
+                    <p>Quashib Faridi</p>
+                </div>
+            </div>
+
+
+        </div>
+
+        <p class="no-artworks" id="no-artworks">
+            No artworks found for the selected filters.
+        </p>
+
+    </section>
+
+
+    <!-- ARTISTS -->
+    <section id="artists">
+
+        <h2>Meet Our Artists</h2>
+
+        <p class="section-description">
+            Every artist has a story. Discover the creative journeys,
+            inspirations and artistic worlds of the creators behind SketchScape.
+        </p>
+
+
+        <!-- ARTIST DIRECTORY -->
+        <div class="artist-directory">
+
+
+            <div class="artist-card">
+                <h3>Quashib Faridi</h3>
+                <p>Sketch Artist | Anime & Realistic Art</p>
+                <a href="#profile-quashib">Explore Profile</a>
+            </div>
+
+
+            <div class="artist-card">
+                <h3>Rishika Rai</h3>
+                <p>Illustrator | Expressive & Contemporary Art</p>
+                <a href="#profile-rishika">Explore Profile</a>
+            </div>
+
+
+            <div class="artist-card">
+                <h3>Shreya Aggarwal</h3>
+                <p>Visual Artist | Colour & Imagination</p>
+                <a href="#profile-shreya">Explore Profile</a>
+            </div>
+
+
+            <div class="artist-card">
+                <h3>Siddhant Bhatt</h3>
+                <p>Artist | Detail & Experimental Sketching</p>
+                <a href="#profile-siddhant">Explore Profile</a>
+            </div>
+
+
+            <div class="artist-card">
+                <h3>Sonakshi Kaushik</h3>
+                <p>Illustrator | Storytelling Through Art</p>
+                <a href="#profile-sonakshi">Explore Profile</a>
+            </div>
+
+
+        </div>
+
+
+        <!-- ARTIST PROFILES -->
+        <div class="artist-profiles">
+
+
+            <!-- QUASHIB -->
+            <div class="artist-profile" id="profile-quashib">
+
+                <h3>Quashib Faridi</h3>
+
+                <p class="artist-speciality">
+                    Sketch Artist | Anime, Portraits & Realistic Art
+                </p>
+
+                <p>
+                    Quashib's artistic journey began during his school years,
+                    when simple sketches gradually became a way for him to
+                    express his imagination and explore his creativity.
+                    Inspired by characters, cinematic worlds and the
+                    intricate details of everyday life, he developed a
+                    growing interest in pencil sketching and illustration.
+                </p>
+
+                <p>
+                    Over time, he began experimenting with different subjects,
+                    including portraits, fictional characters, architecture
+                    and imaginative compositions. His work reflects a
+                    fascination with detail, contrast and the ability of
+                    a simple drawing to capture an entire mood or story.
+                </p>
+
+                <p>
+                    Quashib continues to explore new techniques and challenge
+                    himself through his artwork. Through SketchScape, he hopes
+                    to share his creative process, connect with fellow artists
+                    and inspire others to pursue their artistic interests.
+                </p>
+
+                <a href="#gallery" class="profile-gallery-link">
+                    View Gallery
+                </a>
+
+            </div>
+
+
+            <!-- RISHIKA -->
+            <div class="artist-profile" id="profile-rishika">
+
+                <h3>Rishika Rai</h3>
+
+                <p class="artist-speciality">
+                    Illustrator | Expressive & Contemporary Art
+                </p>
+
+                <p>
+                    Rishika discovered her love for drawing during school,
+                    where doodles in notebooks and small illustrations
+                    gradually grew into a creative passion. She enjoyed
+                    observing people, emotions and everyday surroundings,
+                    often turning these observations into sketches of her own.
+                </p>
+
+                <p>
+                    Her artistic style revolves around expression, movement
+                    and the subtle details that make an illustration feel
+                    personal. She enjoys experimenting with compositions,
+                    combining imagination with inspiration drawn from
+                    everyday experiences, nature and visual storytelling.
+                </p>
+
+                <p>
+                    As she continues to grow as an artist, Rishika aims to
+                    develop a distinctive visual identity and explore new
+                    creative possibilities. She believes art is not simply
+                    about perfection, but about communicating something
+                    meaningful through each creation.
+                </p>
+
+                <button class="view-collection" data-artist="rishika">
+                    View Collection
+                </button>
+
+            </div>
+
+
+            <!-- SHREYA -->
+            <div class="artist-profile" id="profile-shreya">
+
+                <h3>Shreya Aggarwal</h3>
+
+                <p class="artist-speciality">
+                    Visual Artist | Colour, Imagination & Composition
+                </p>
+
+                <p>
+                    Shreya's interest in art first took shape during her
+                    school days, when she found herself drawn to colours,
+                    creative projects and the freedom of making something
+                    entirely her own. What started as a hobby gradually
+                    became an important part of how she explored ideas
+                    and expressed herself.
+                </p>
+
+                <p>
+                    She enjoys exploring visual composition, experimenting
+                    with different artistic approaches and bringing
+                    imaginative ideas to life. Her creative interests
+                    include illustrations, colourful designs and artwork
+                    inspired by the beauty of ordinary moments.
+                </p>
+
+                <p>
+                    Shreya sees every artwork as an opportunity to learn
+                    something new. Her journey is driven by curiosity,
+                    experimentation and a desire to make art that resonates
+                    with people beyond its visual appearance.
+                </p>
+
+                <button class="view-collection" data-artist="shreya">
+                    View Collection
+                </button>
+
+            </div>
+
+
+            <!-- SIDDHANT -->
+            <div class="artist-profile" id="profile-siddhant">
+
+                <h3>Siddhant Bhatt</h3>
+
+                <p class="artist-speciality">
+                    Artist | Detail-Oriented & Experimental Sketching
+                </p>
+
+                <p>
+                    Siddhant began exploring drawing during school,
+                    initially through casual sketches and creative experiments.
+                    He gradually developed an appreciation for the precision,
+                    patience and observation that sketching demands,
+                    particularly when working with intricate details
+                    and complex forms.
+                </p>
+
+                <p>
+                    He is interested in exploring different subjects and
+                    techniques, often paying attention to structure,
+                    proportions, shading and fine details. His creative
+                    process involves learning through practice,
+                    revisiting ideas and constantly refining his work.
+                </p>
+
+                <p>
+                    Siddhant hopes to expand his artistic abilities by
+                    experimenting with new styles and mediums. He views
+                    art as an ongoing journey of discovery, where every
+                    sketch contributes to a deeper understanding of
+                    creativity and visual expression.
+                </p>
+
+                <button class="view-collection" data-artist="siddhant">
+                    View Collection
+                </button>
+
+            </div>
+
+
+            <!-- SONAKSHI -->
+            <div class="artist-profile" id="profile-sonakshi">
+
+                <h3>Sonakshi Kaushik</h3>
+
+                <p class="artist-speciality">
+                    Illustrator | Creative Storytelling & Visual Expression
+                </p>
+
+                <p>
+                    Sonakshi's artistic journey started in school, where
+                    drawing and creative activities became a way to explore
+                    ideas beyond the classroom. She enjoyed transforming
+                    thoughts, emotions and observations into visual forms,
+                    gradually developing a deeper connection with art.
+                </p>
+
+                <p>
+                    Her creative interests centre around illustration,
+                    expressive compositions and visual storytelling.
+                    She finds inspiration in everyday life, imagination,
+                    experiences and the little details that often go unnoticed.
+                    For her, every drawing can communicate a feeling,
+                    a memory or a story without the need for words.
+                </p>
+
+                <p>
+                    Through continued practice and exploration, Sonakshi
+                    aims to discover new ways of presenting her ideas
+                    and developing her artistic voice. She hopes her work
+                    encourages others to appreciate creativity and find
+                    their own ways of expressing themselves.
+                </p>
+
+                <button class="view-collection" data-artist="sonakshi">
+                    View Collection
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about">
+
+        <h2>About SketchScape</h2>
+
+        <div class="about-content">
+
+            <p>
+                SketchScape is a digital art showcase created to bring
+                emerging artists and art enthusiasts together through
+                a shared appreciation for creativity.
+            </p>
+
+            <p>
+                We believe that every artist deserves a space where
+                their work can be discovered, appreciated and celebrated.
+                SketchScape provides a platform to explore artistic
+                expression, discover creators and experience the stories
+                behind their work.
+            </p>
+
+            <p>
+                From sketches and illustrations to imaginative
+                compositions, SketchScape celebrates the diversity
+                of creativity and the journey of every artist.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2>Get in Touch</h2>
+
+        <p class="section-description">
+            Have a question, collaboration idea or suggestion?
+            We'd love to hear from you.
+        </p>
+
+        <form id="contact-form">
+
+            <input
+                type="text"
+                id="contact-name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="contact-email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="contact-message"
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>SketchScape — Where Art Finds Its Audience.</p>
+
+        <p>&copy; 2026 SketchScape. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
